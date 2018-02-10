@@ -9,4 +9,8 @@ Features:
 * BLE client for status synchronization and control
 * Low power consumption
 
+See also: https://www.thingiverse.com/thing:2789144
 
+Used libraries:
+* Adafruit GFX
+* EPD4in2 library modified by Ben Krasnow on https://drive.google.com/drive/folders/0B4YXWiqYWB99UmRYQi1qdXJIVFk
