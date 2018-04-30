@@ -14,3 +14,5 @@ See also: https://www.thingiverse.com/thing:2789144
 Used libraries:
 * Adafruit GFX
 * EPD4in2 library modified by Ben Krasnow on https://drive.google.com/drive/folders/0B4YXWiqYWB99UmRYQi1qdXJIVFk
+
+Since the HMI and BLE communication is specific to your needs, consider the is example which requires modification.
